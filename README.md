@@ -7,6 +7,8 @@ The team (Florent Boxus, Alex Rousseau, Anes Skrijelj, Maxime Temoschenko, Tom W
     </video>
 </p>
 
+![protobot-demo](./video/demo_protobot.gif)
+
 
 ## Hardware
 
